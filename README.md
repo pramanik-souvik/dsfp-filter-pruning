@@ -111,8 +111,8 @@ The VGG-16 notebook also prints a per-layer channel table at 70% pruning: 4,224 
 ## Getting started
 
 ```bash
-git clone https://github.com/pramanik-souvik/DSFP-The-Differential-Sensitivity-Fusion-Approach.git
-cd DSFP-The-Differential-Sensitivity-Fusion-Approach
+git clone https://github.com/pramanik-souvik/dsfp-filter-pruning.git
+cd dsfp-filter-pruning
 pip install -r requirements.txt
 jupyter notebook vgg16-cifar10-revised.ipynb
 ```
