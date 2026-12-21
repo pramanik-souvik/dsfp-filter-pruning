@@ -1,0 +1,7 @@
+torch
+torchvision
+thop
+numpy
+pandas
+tqdm
+jupyter
